@@ -17,8 +17,8 @@
   --creme:#f3e7d3;
   --creme-2:#e9d9bf;
   --mostarda:#e0a02c;
-  --tijolo:#b6472f;
-  --tijolo-texto:#963923; /* tijolo mais escuro, para texto pequeno sobre creme (contraste) */
+  --tijolo:#8B0000;
+  --tijolo-texto:#8B0000; /* tijolo mais escuro, para texto pequeno sobre creme (contraste) */
   --titulo:"Archivo", "Arial Black", system-ui, sans-serif;
   --serif:"Instrument Serif", Georgia, serif;
   --raio:6px;
@@ -78,7 +78,7 @@ section{padding:96px 0;position:relative}
 /* ===== 1. CAPA ===== */
 .capa{padding:140px 0 0;overflow:hidden;overflow:clip;background:
   radial-gradient(ellipse 60% 50% at 85% 30%, rgba(224,160,44,.12), transparent 70%),
-  radial-gradient(ellipse 50% 40% at 10% 90%, rgba(182,71,47,.14), transparent 70%), var(--carvao)}
+  radial-gradient(ellipse 50% 40% at 10% 90%, rgba(139,0,0,.14), transparent 70%), var(--carvao)}
 .capa-grade{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding-bottom:80px}
 .capa h1{font-size:clamp(2.8rem,8.2vw,7rem);margin:0 0 22px}
 .capa h1 .linha{display:block}
@@ -108,7 +108,7 @@ section{padding:96px 0;position:relative}
 
 /* Espaço reservado para foto e vídeo (degradê com legenda) */
 .reservado{position:relative;width:100%;height:100%;display:flex;align-items:flex-end;justify-content:flex-start;padding:16px;color:var(--creme);
-  background:linear-gradient(150deg,var(--tijolo) 0%,#7d2f1f 45%,var(--carvao) 100%)}
+  background:linear-gradient(150deg,var(--tijolo) 0%,#5c0000 45%,var(--carvao) 100%)}
 .reservado::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(45deg,rgba(255,255,255,.04) 0 2px,transparent 2px 14px)}
 .reservado span{position:relative;font-size:.72rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;background:rgba(22,19,16,.75);padding:6px 10px;border-radius:4px}
 .reservado img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
@@ -125,7 +125,7 @@ section{padding:96px 0;position:relative}
 /* ===== 2. SOBRE ===== */
 .sobre-grade{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:center}
 .foto-sobre{aspect-ratio:4/5;border-radius:var(--raio);overflow:hidden;box-shadow:16px 16px 0 var(--mostarda)}
-.foto-sobre .reservado{background:linear-gradient(160deg,var(--mostarda) 0%,var(--tijolo) 60%,#5b2316 100%)}
+.foto-sobre .reservado{background:linear-gradient(160deg,var(--mostarda) 0%,var(--tijolo) 60%,#3d0000 100%)}
 .sobre-texto p{font-size:1.08rem;margin:0 0 16px}
 .promessas{list-style:none;padding:0;margin:30px 0;display:grid;gap:12px}
 .promessas li{display:flex;gap:16px;align-items:center;padding:16px 18px;background:var(--creme-2);border-radius:var(--raio);font-weight:700}
@@ -208,7 +208,7 @@ section{padding:96px 0;position:relative}
 .campo label{display:block;font-size:.76rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;margin-bottom:8px}
 .campo input,.campo textarea{width:100%;font:500 1rem "Archivo",sans-serif;color:var(--carvao);background:#fffaf1;border:2px solid #cdb995;border-radius:var(--raio);padding:14px 16px}
 .campo textarea{min-height:140px;resize:vertical}
-.campo input:focus,.campo textarea:focus{border-color:var(--tijolo);outline:none;box-shadow:0 0 0 3px rgba(182,71,47,.25)}
+.campo input:focus,.campo textarea:focus{border-color:var(--tijolo);outline:none;box-shadow:0 0 0 3px rgba(139,0,0,.25)}
 .formulario .botao{width:100%}
 .formulario .botao-primario{background:var(--carvao);color:var(--creme)}
 .formulario .botao-primario:hover{background:#2c251f}
@@ -667,11 +667,11 @@ $("#lista-destaques").innerHTML = DESTAQUES.map((d, i) => `
 
 /* Trabalhos e filtros */
 const coresNicho = {
-  beleza:   "linear-gradient(150deg,#b6472f,#6e2a1b 60%,#161310)",
+  beleza:   "linear-gradient(150deg,#8B0000,#4f0000 60%,#161310)",
   skincare: "linear-gradient(150deg,#f3e7d3,#e0a02c 55%,#8a5a14)",
-  moda:     "linear-gradient(150deg,#e0a02c,#b6472f 60%,#3a1810)",
+  moda:     "linear-gradient(150deg,#e0a02c,#8B0000 60%,#2a0000)",
   casa:     "linear-gradient(150deg,#8f7a5e,#4a3c2e 55%,#161310)",
-  fitness:  "linear-gradient(150deg,#d9833a,#b6472f 50%,#161310)"
+  fitness:  "linear-gradient(150deg,#d9833a,#8B0000 50%,#161310)"
 };
 const nomeNicho = (id) => (NICHOS.find((n) => n.id === id) || {}).nome || id;
 
