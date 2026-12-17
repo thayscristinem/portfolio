@@ -1597,13 +1597,23 @@ function previaNicho(card) {
   tocarNicho(card, false);
   clearTimeout(card._timer); card._timer = setTimeout(() => pararNicho(card), PREVIA_NICHO + 12000);   /* segurança, se o vídeo não carregar */
 }
-/* toca sozinho (sem som) quando o vídeo aparece na tela; no computador, passar o mouse também toca */
-const vigiaNichos = new IntersectionObserver((itens) => itens.forEach((it) => {
+/* computador: o mouse parado 2 s em cima do vídeo dá um mini play de 10 s sem som; tirou o mouse, para.
+   celular/tablet (sem mouse): toca sozinho, sem som, quando o vídeo aparece na tela */
+const ESPERA_MOUSE = 2000;
+const temMouse = matchMedia("(hover: hover) and (pointer: fine)").matches;
+const vigiaNichos = temMouse ? null : new IntersectionObserver((itens) => itens.forEach((it) => {
   if (it.isIntersecting) previaNicho(it.target); else pararNicho(it.target);
 }), { threshold: 0.6 });
 linhasNichos.querySelectorAll(".nicho-video").forEach((card) => {
-  vigiaNichos.observe(card);
-  card.addEventListener("mouseenter", () => previaNicho(card));
+  if (vigiaNichos) { vigiaNichos.observe(card); return; }
+  const esperar = () => {   /* recomeça a contagem a cada movimento: só toca com o mouse parado */
+    clearTimeout(card._espera);
+    if (card.querySelector("iframe")) return;
+    card._espera = setTimeout(() => previaNicho(card), ESPERA_MOUSE);
+  };
+  card.addEventListener("mouseenter", esperar);
+  card.addEventListener("mousemove", esperar);
+  card.addEventListener("mouseleave", () => { clearTimeout(card._espera); pararNicho(card); });
 });
 linhasNichos.addEventListener("click", (e) => {
   if (editandoSite()) return;
