@@ -1,6 +1,6 @@
 /* Gerado sozinho todo dia por atualizar-videos.ps1 a partir do Google Doc. Não edite: as mudanças voltam no dia seguinte. */
 window.VIDEOS_DOC = {
-    "atualizado":  "2026-12-16 17:43",
+    "atualizado":  "2026-12-17 08:00",
     "nichos":  {
                    "haircare":  [
                                     {
