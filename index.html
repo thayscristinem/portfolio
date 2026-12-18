@@ -2,9 +2,10 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
-<!-- Celular e tablet: mostram o site EXATAMENTE igual ao computador (mesma largura de 1160px),
-     só que reduzido para caber na tela. O computador ignora esta linha. -->
-<meta name="viewport" content="width=1160">
+<!-- Celular e tablet: mostram o site EXATAMENTE igual ao computador, só que reduzido para caber na tela.
+     O tamanho no celular fica em 78% (1160 / 0,78 = 1487). Para mudar: 100% = 1160, 90% = 1289, 78% = 1487, 70% = 1657.
+     O computador ignora esta linha. -->
+<meta name="viewport" content="width=1487">
 <title>Thays Cristine Oliveira Martins | Portfólio UGC</title>
 <meta name="description" content="Portfólio UGC de Thays Cristine: vídeos de beleza, skincare, moda, casa e fitness que aproximam marcas de pessoas reais. São Paulo, SP.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -34,10 +35,13 @@
 }
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%;text-size-adjust:100%}   /* o celular não aumenta as letras sozinho */
-/* enfeites que passam da borda (respingos, faixa de marcas) são cortados na lateral,
-   assim o celular mostra a página inteira certinha, sem faixa escura do lado */
-html,body{overflow-x:clip}
-main > *, body > footer{overflow-x:clip}
+/* SÓ NO CELULAR (tela de toque): enfeites que passam da borda (respingos, faixa de marcas)
+   são cortados na lateral, assim o celular mostra a página inteira certinha, sem faixa escura do lado.
+   No computador (mouse) esta regra não vale. */
+@media (hover:none) and (pointer:coarse){
+  html,body{overflow-x:clip}
+  main > *, body > footer{overflow-x:clip}
+}
 body{margin:0;background:var(--preto);color:var(--preto);font-family:var(--texto);font-weight:500;line-height:1.6;overflow-x:hidden}
 img{max-width:100%;display:block}
 a{color:inherit}
