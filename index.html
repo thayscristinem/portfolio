@@ -2,9 +2,9 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<script>/* Celular: mostra o site igual ao computador (mesma largura), só que reduzido na tela */
-(function(){ if (Math.min(screen.width, screen.height) <= 760) document.querySelector('meta[name=viewport]').setAttribute('content', 'width=1160'); })();</script>
+<!-- Celular e tablet: mostram o site EXATAMENTE igual ao computador (mesma largura de 1160px),
+     só que reduzido para caber na tela. O computador ignora esta linha. -->
+<meta name="viewport" content="width=1160">
 <title>Thays Cristine Oliveira Martins | Portfólio UGC</title>
 <meta name="description" content="Portfólio UGC de Thays Cristine: vídeos de beleza, skincare, moda, casa e fitness que aproximam marcas de pessoas reais. São Paulo, SP.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -33,7 +33,11 @@
   --etiqueta:polygon(1.5% 4%,98% 0,100% 28%,97.5% 50%,100% 76%,98.5% 100%,2% 96%,0 72%,2.5% 50%,0 24%);
 }
 *,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%;text-size-adjust:100%}   /* o celular não aumenta as letras sozinho */
+/* enfeites que passam da borda (respingos, faixa de marcas) são cortados na lateral,
+   assim o celular mostra a página inteira certinha, sem faixa escura do lado */
+html,body{overflow-x:clip}
+main > *, body > footer{overflow-x:clip}
 body{margin:0;background:var(--preto);color:var(--preto);font-family:var(--texto);font-weight:500;line-height:1.6;overflow-x:hidden}
 img{max-width:100%;display:block}
 a{color:inherit}
