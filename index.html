@@ -2573,7 +2573,10 @@ html.editando #ed-barra input,html.editando #ed-barra button,html.editando #ed-b
         p.className = "texto-novo";
         p.id = c.id;
         p.textContent = "Escreva aqui";
-        p.style.left = c.left + "px";
+        /* posição contada a partir do MEIO da seção, como os títulos centralizados: assim o texto
+           fica no mesmo lugar em relação ao resto em qualquer tamanho de tela.
+           c.w = largura da seção quando o texto foi criado (os antigos foram ajustados numa seção de 1049px) */
+        p.style.left = "calc(50% + " + Math.round(c.left - (c.w || 1049) / 2) + "px)";
         p.style.top = c.top + "px";
         p.setAttribute("data-copia", "");
         p.setAttribute("data-novo", "");
@@ -2740,7 +2743,7 @@ html.editando #ed-barra input,html.editando #ed-barra button,html.editando #ed-b
     const pai = base && base.closest("main > *, body > footer");
     if (!pai) { aviso.textContent = "Role a página até a parte onde quer o texto e clique de novo."; return; }
     const r = pai.getBoundingClientRect();
-    const c = { id: "texto-" + Date.now().toString(36), novo: "texto", pai: endereco(pai),
+    const c = { id: "texto-" + Date.now().toString(36), novo: "texto", pai: endereco(pai), w: Math.round(r.width),
       left: Math.round(Math.max(20, innerWidth / 2 - r.left - 120)), top: Math.round(Math.max(20, innerHeight / 2 - r.top - 30)) };
     const novo = criarCopia(c);
     if (!novo) { aviso.textContent = "Não deu para criar o texto aqui."; return; }
