@@ -1,6 +1,6 @@
 /* Gerado sozinho todo dia por atualizar-videos.ps1 a partir do Google Doc. Não edite: as mudanças voltam no dia seguinte. */
 window.VIDEOS_DOC = {
-    "atualizado":  "2026-12-18 08:00",
+    "atualizado":  "2026-12-19 03:42",
     "nichos":  {
                    "haircare":  [
                                     {
@@ -32,6 +32,26 @@ window.VIDEOS_DOC = {
                                     {
                                         "marca":  "Dove",
                                         "link":  "https://youtube.com/shorts/tjIP7_M25_4"
+                                    },
+                                    {
+                                        "marca":  "Dove",
+                                        "link":  "https://youtube.com/shorts/ktYbjuybZso?feature=share"
+                                    },
+                                    {
+                                        "marca":  "Avon",
+                                        "link":  "https://youtube.com/shorts/iucrrqRJkj0?feature=share"
+                                    },
+                                    {
+                                        "marca":  "Secret",
+                                        "link":  "https://youtube.com/shorts/nMpj55vv6TE?feature=share"
+                                    },
+                                    {
+                                        "marca":  "Alva",
+                                        "link":  "https://youtube.com/shorts/Uyl0ycqdmfI?feature=share"
+                                    },
+                                    {
+                                        "marca":  "Sensodyne",
+                                        "link":  "https://youtube.com/shorts/E_Rm-Zsxy_U?feature=share"
                                     }
                                 ],
                    "makeup":  [
@@ -54,6 +74,30 @@ window.VIDEOS_DOC = {
                                   {
                                       "marca":  "Avon",
                                       "link":  "https://youtube.com/shorts/zp3OOXaDfn8"
+                                  },
+                                  {
+                                      "marca":  "Mac",
+                                      "link":  "https://youtube.com/shorts/0dTsbPZv06M"
+                                  },
+                                  {
+                                      "marca":  "Loreal",
+                                      "link":  "https://youtube.com/shorts/00czmJAmSFI"
+                                  },
+                                  {
+                                      "marca":  "Sunless",
+                                      "link":  "https://youtube.com/shorts/olYpxKMtCok"
+                                  },
+                                  {
+                                      "marca":  "Mac",
+                                      "link":  "https://youtube.com/shorts/IsF7bOhZ58s"
+                                  },
+                                  {
+                                      "marca":  "Sunless",
+                                      "link":  "https://youtube.com/shorts/6GGtacQyNBY"
+                                  },
+                                  {
+                                      "marca":  "Loverain",
+                                      "link":  "https://youtube.com/shorts/Cd1QhO905tc"
                                   }
                               ],
                    "moda-provador":  [
@@ -81,6 +125,10 @@ window.VIDEOS_DOC = {
                                     {
                                         "marca":  "Oboticario",
                                         "link":  "https://youtube.com/shorts/-XpAytiG72E"
+                                    },
+                                    {
+                                        "marca":  "Loverain",
+                                        "link":  "https://youtube.com/shorts/-nVkHuIccbY?feature=share"
                                     }
                                 ],
                    "joias":  [
@@ -162,16 +210,28 @@ window.VIDEOS_DOC = {
                   "G-aqjIg-zb8":  "imagens/capas/G-aqjIg-zb8.jpg",
                   "k4hpxsj5V40":  "imagens/capas/k4hpxsj5V40.jpg",
                   "tjIP7_M25_4":  "imagens/capas/tjIP7_M25_4.jpg",
+                  "ktYbjuybZso":  "imagens/capas/ktYbjuybZso.jpg",
+                  "iucrrqRJkj0":  "imagens/capas/iucrrqRJkj0.jpg",
+                  "nMpj55vv6TE":  "imagens/capas/nMpj55vv6TE.jpg",
+                  "Uyl0ycqdmfI":  "imagens/capas/Uyl0ycqdmfI.jpg",
+                  "E_Rm-Zsxy_U":  "imagens/capas/E_Rm-Zsxy_U.jpg",
                   "xM5ZN6Zl0Pc":  "imagens/capas/xM5ZN6Zl0Pc.jpg",
                   "KkT2bfeqlCo":  "imagens/capas/KkT2bfeqlCo.jpg",
                   "zzq9P422wZk":  "imagens/capas/zzq9P422wZk.jpg",
                   "l2Nrm1KQMfU":  "imagens/capas/l2Nrm1KQMfU.jpg",
                   "zp3OOXaDfn8":  "imagens/capas/zp3OOXaDfn8.jpg",
+                  "0dTsbPZv06M":  "imagens/capas/0dTsbPZv06M.jpg",
+                  "00czmJAmSFI":  "imagens/capas/00czmJAmSFI.jpg",
+                  "olYpxKMtCok":  "imagens/capas/olYpxKMtCok.jpg",
+                  "IsF7bOhZ58s":  "imagens/capas/IsF7bOhZ58s.jpg",
+                  "6GGtacQyNBY":  "imagens/capas/6GGtacQyNBY.jpg",
+                  "Cd1QhO905tc":  "imagens/capas/Cd1QhO905tc.jpg",
                   "kEPSdpwkn9Q":  "imagens/capas/kEPSdpwkn9Q.jpg",
                   "5L1mBG1k-dc":  "imagens/capas/5L1mBG1k-dc.jpg",
                   "gox2QdPSFco":  "imagens/capas/gox2QdPSFco.jpg",
                   "4zMOE-M7J2Y":  "imagens/capas/4zMOE-M7J2Y.jpg",
                   "-XpAytiG72E":  "imagens/capas/-XpAytiG72E.jpg",
+                  "-nVkHuIccbY":  "imagens/capas/-nVkHuIccbY.jpg",
                   "iw6QbQJqxUM":  "imagens/capas/iw6QbQJqxUM.jpg",
                   "xi5kduxzovk":  "imagens/capas/xi5kduxzovk.jpg",
                   "kTCQHFIdENQ":  "imagens/capas/kTCQHFIdENQ.jpg",
