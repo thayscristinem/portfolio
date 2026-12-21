@@ -1,6 +1,6 @@
 /* Gerado sozinho todo dia por atualizar-videos.ps1 a partir do Google Doc. Não edite: as mudanças voltam no dia seguinte. */
 window.VIDEOS_DOC = {
-    "atualizado":  "2026-12-20 08:01",
+    "atualizado":  "2026-12-21 02:17",
     "nichos":  {
                    "haircare":  [
                                     {
@@ -14,6 +14,34 @@ window.VIDEOS_DOC = {
                                     {
                                         "marca":  "Loreal Profissonal",
                                         "link":  "https://youtube.com/shorts/P3EBtUvvBZw"
+                                    },
+                                    {
+                                        "marca":  "Eudora",
+                                        "link":  "https://youtube.com/shorts/6m3yPki7wqo"
+                                    },
+                                    {
+                                        "marca":  "Loreal Elseve",
+                                        "link":  "https://youtube.com/shorts/-2NtK7lLgdg"
+                                    },
+                                    {
+                                        "marca":  "Loreal Elseve",
+                                        "link":  "https://youtube.com/shorts/k2NmXdmTtjU"
+                                    },
+                                    {
+                                        "marca":  "Pantene",
+                                        "link":  "https://youtube.com/shorts/96AnDe7r_ds"
+                                    },
+                                    {
+                                        "marca":  "Loreal Profissonal",
+                                        "link":  "https://youtube.com/shorts/s2pLPQE2bRg"
+                                    },
+                                    {
+                                        "marca":  "ProHairmony",
+                                        "link":  "https://youtube.com/shorts/QPLSriZ7BcA"
+                                    },
+                                    {
+                                        "marca":  "Dove",
+                                        "link":  "https://youtube.com/shorts/mEWgJbe0juE"
                                     }
                                 ],
                    "bodycare":  [
@@ -108,10 +136,49 @@ window.VIDEOS_DOC = {
                                          {
                                              "marca":  "Di Santinni",
                                              "link":  "https://youtube.com/shorts/5L1mBG1k-dc"
+                                         },
+                                         {
+                                             "marca":  "Shopee",
+                                             "link":  "https://youtube.com/shorts/sNsosRZNLo8"
+                                         },
+                                         {
+                                             "marca":  "Liviana",
+                                             "link":  "https://youtube.com/shorts/Cf3xw4Vqq2g"
                                          }
                                      ],
                    "moda-trends":  [
-
+                                       {
+                                           "marca":  "Liviana",
+                                           "link":  "https://youtube.com/shorts/2eKV8Zkk8gc"
+                                       },
+                                       {
+                                           "marca":  "Liviana",
+                                           "link":  "https://youtube.com/shorts/_A1-9k9Ndjg"
+                                       },
+                                       {
+                                           "marca":  "Liviana",
+                                           "link":  "https://youtube.com/shorts/ylAK6ByUXrI"
+                                       },
+                                       {
+                                           "marca":  "Liviana",
+                                           "link":  "https://youtube.com/shorts/JydjLk3B0TY"
+                                       },
+                                       {
+                                           "marca":  "Liviana",
+                                           "link":  "https://youtube.com/shorts/7l6m1Ry3xds"
+                                       },
+                                       {
+                                           "marca":  "Liviana",
+                                           "link":  "https://youtube.com/shorts/9jfQ5arDF_8"
+                                       },
+                                       {
+                                           "marca":  "Liviana",
+                                           "link":  "https://youtube.com/shorts/8hHbVIki9so"
+                                       },
+                                       {
+                                           "marca":  "Liviana",
+                                           "link":  "https://youtube.com/shorts/n_dQTg9TDnc"
+                                       }
                                    ],
                    "skincare":  [
                                     {
@@ -135,6 +202,14 @@ window.VIDEOS_DOC = {
                                  {
                                      "marca":  "Din acessorios",
                                      "link":  "https://youtube.com/shorts/iw6QbQJqxUM"
+                                 },
+                                 {
+                                     "marca":  "Din acessórios",
+                                     "link":  "https://youtube.com/shorts/5AV8BIUVS5c"
+                                 },
+                                 {
+                                     "marca":  "Din acessórios",
+                                     "link":  "https://youtube.com/shorts/OyZS-nYoteg"
                                  }
                              ],
                    "oculos":  [
@@ -206,6 +281,13 @@ window.VIDEOS_DOC = {
                   "tcl-8dOL1iA":  "imagens/capas/tcl-8dOL1iA.jpg",
                   "pYLDlZi5bpQ":  "imagens/capas/pYLDlZi5bpQ.jpg",
                   "P3EBtUvvBZw":  "imagens/capas/P3EBtUvvBZw.jpg",
+                  "6m3yPki7wqo":  "imagens/capas/6m3yPki7wqo.jpg",
+                  "-2NtK7lLgdg":  "imagens/capas/-2NtK7lLgdg.jpg",
+                  "k2NmXdmTtjU":  "imagens/capas/k2NmXdmTtjU.jpg",
+                  "96AnDe7r_ds":  "imagens/capas/96AnDe7r_ds.jpg",
+                  "s2pLPQE2bRg":  "imagens/capas/s2pLPQE2bRg.jpg",
+                  "QPLSriZ7BcA":  "imagens/capas/QPLSriZ7BcA.jpg",
+                  "mEWgJbe0juE":  "imagens/capas/mEWgJbe0juE.jpg",
                   "WfJfOquEsZE":  "imagens/capas/WfJfOquEsZE.jpg",
                   "G-aqjIg-zb8":  "imagens/capas/G-aqjIg-zb8.jpg",
                   "k4hpxsj5V40":  "imagens/capas/k4hpxsj5V40.jpg",
@@ -228,11 +310,23 @@ window.VIDEOS_DOC = {
                   "Cd1QhO905tc":  "imagens/capas/Cd1QhO905tc.jpg",
                   "kEPSdpwkn9Q":  "imagens/capas/kEPSdpwkn9Q.jpg",
                   "5L1mBG1k-dc":  "imagens/capas/5L1mBG1k-dc.jpg",
+                  "sNsosRZNLo8":  "imagens/capas/sNsosRZNLo8.jpg",
+                  "Cf3xw4Vqq2g":  "imagens/capas/Cf3xw4Vqq2g.jpg",
+                  "2eKV8Zkk8gc":  "imagens/capas/2eKV8Zkk8gc.jpg",
+                  "_A1-9k9Ndjg":  "imagens/capas/_A1-9k9Ndjg.jpg",
+                  "ylAK6ByUXrI":  "imagens/capas/ylAK6ByUXrI.jpg",
+                  "JydjLk3B0TY":  "imagens/capas/JydjLk3B0TY.jpg",
+                  "7l6m1Ry3xds":  "imagens/capas/7l6m1Ry3xds.jpg",
+                  "9jfQ5arDF_8":  "imagens/capas/9jfQ5arDF_8.jpg",
+                  "8hHbVIki9so":  "imagens/capas/8hHbVIki9so.jpg",
+                  "n_dQTg9TDnc":  "imagens/capas/n_dQTg9TDnc.jpg",
                   "gox2QdPSFco":  "imagens/capas/gox2QdPSFco.jpg",
                   "4zMOE-M7J2Y":  "imagens/capas/4zMOE-M7J2Y.jpg",
                   "-XpAytiG72E":  "imagens/capas/-XpAytiG72E.jpg",
                   "-nVkHuIccbY":  "imagens/capas/-nVkHuIccbY.jpg",
                   "iw6QbQJqxUM":  "imagens/capas/iw6QbQJqxUM.jpg",
+                  "5AV8BIUVS5c":  "imagens/capas/5AV8BIUVS5c.jpg",
+                  "OyZS-nYoteg":  "imagens/capas/OyZS-nYoteg.jpg",
                   "xi5kduxzovk":  "imagens/capas/xi5kduxzovk.jpg",
                   "kTCQHFIdENQ":  "imagens/capas/kTCQHFIdENQ.jpg",
                   "p6e3_weepj4":  "imagens/capas/p6e3_weepj4.jpg",
