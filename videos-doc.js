@@ -1,6 +1,6 @@
 /* Gerado sozinho todo dia por atualizar-videos.ps1 a partir do Google Doc. Não edite: as mudanças voltam no dia seguinte. */
 window.VIDEOS_DOC = {
-    "atualizado":  "2026-12-21 02:17",
+    "atualizado":  "2026-12-21 08:01",
     "nichos":  {
                    "haircare":  [
                                     {
@@ -210,18 +210,66 @@ window.VIDEOS_DOC = {
                                  {
                                      "marca":  "Din acessórios",
                                      "link":  "https://youtube.com/shorts/OyZS-nYoteg"
+                                 },
+                                 {
+                                     "marca":  "Din acessórios",
+                                     "link":  "https://youtube.com/shorts/l48NyB6Qw2Q"
                                  }
                              ],
                    "oculos":  [
                                   {
                                       "marca":  "Prevent",
-                                      "link":  "https://youtube.com/shorts/xi5kduxzovk"
+                                      "link":  "https://youtube.com/shorts/9H1nwyYX-xY"
+                                  },
+                                  {
+                                      "marca":  "Prevent",
+                                      "link":  "https://youtube.com/shorts/hjZXdiZi4aE"
+                                  },
+                                  {
+                                      "marca":  "Prevent",
+                                      "link":  "https://youtube.com/shorts/JakOk4NemaU"
+                                  },
+                                  {
+                                      "marca":  "Prevent",
+                                      "link":  "https://youtube.com/shorts/CkD-Kt0vTTo"
                                   }
                               ],
                    "experiencias":  [
                                         {
                                             "marca":  "Tina pizzaria",
                                             "link":  "https://youtube.com/shorts/kTCQHFIdENQ"
+                                        },
+                                        {
+                                            "marca":  "Casa do Povo",
+                                            "link":  "https://youtube.com/shorts/EVyTA4VwTBs"
+                                        },
+                                        {
+                                            "marca":  "Mais shopping",
+                                            "link":  "https://youtube.com/shorts/Ir5y3Lh2lgE"
+                                        },
+                                        {
+                                            "marca":  "Pousada Aime",
+                                            "link":  "https://youtube.com/shorts/QOVXwQqA4kk"
+                                        },
+                                        {
+                                            "marca":  "Jucabowling",
+                                            "link":  "https://youtube.com/shorts/3ggX7KdP3LY"
+                                        },
+                                        {
+                                            "marca":  "Pro Corpo",
+                                            "link":  "https://youtube.com/shorts/j13Nmg7tbuw"
+                                        },
+                                        {
+                                            "marca":  "Loa Fotografia",
+                                            "link":  "https://youtube.com/shorts/YcHCUGw2p1I"
+                                        },
+                                        {
+                                            "marca":  "Betânia Nutricionista",
+                                            "link":  "https://youtube.com/shorts/2_LZJ8w_q2w"
+                                        },
+                                        {
+                                            "marca":  "Allp Fit",
+                                            "link":  "https://youtube.com/shorts/g83ZPPShEHQ"
                                         }
                                     ],
                    "fitness":  [
@@ -327,8 +375,20 @@ window.VIDEOS_DOC = {
                   "iw6QbQJqxUM":  "imagens/capas/iw6QbQJqxUM.jpg",
                   "5AV8BIUVS5c":  "imagens/capas/5AV8BIUVS5c.jpg",
                   "OyZS-nYoteg":  "imagens/capas/OyZS-nYoteg.jpg",
-                  "xi5kduxzovk":  "imagens/capas/xi5kduxzovk.jpg",
+                  "l48NyB6Qw2Q":  "imagens/capas/l48NyB6Qw2Q.jpg",
+                  "9H1nwyYX-xY":  "imagens/capas/9H1nwyYX-xY.jpg",
+                  "hjZXdiZi4aE":  "imagens/capas/hjZXdiZi4aE.jpg",
+                  "JakOk4NemaU":  "imagens/capas/JakOk4NemaU.jpg",
+                  "CkD-Kt0vTTo":  "imagens/capas/CkD-Kt0vTTo.jpg",
                   "kTCQHFIdENQ":  "imagens/capas/kTCQHFIdENQ.jpg",
+                  "EVyTA4VwTBs":  "imagens/capas/EVyTA4VwTBs.jpg",
+                  "Ir5y3Lh2lgE":  "imagens/capas/Ir5y3Lh2lgE.jpg",
+                  "QOVXwQqA4kk":  "imagens/capas/QOVXwQqA4kk.jpg",
+                  "3ggX7KdP3LY":  "imagens/capas/3ggX7KdP3LY.jpg",
+                  "j13Nmg7tbuw":  "imagens/capas/j13Nmg7tbuw.jpg",
+                  "YcHCUGw2p1I":  "imagens/capas/YcHCUGw2p1I.jpg",
+                  "2_LZJ8w_q2w":  "imagens/capas/2_LZJ8w_q2w.jpg",
+                  "g83ZPPShEHQ":  "imagens/capas/g83ZPPShEHQ.jpg",
                   "p6e3_weepj4":  "imagens/capas/p6e3_weepj4.jpg",
                   "_Q3ShpWx7n4":  "imagens/capas/_Q3ShpWx7n4.jpg",
                   "L95siC4vfcQ":  "imagens/capas/L95siC4vfcQ.jpg",
