@@ -245,7 +245,8 @@ html.ed-brilhos .formatos li > :not(.postit-peca):not(.postit-fita){pointer-even
 .galeria-faixa{position:relative;z-index:1;overflow:hidden;padding:14px 0 24px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
 .galeria-trilho{display:flex;gap:20px;width:max-content;list-style:none;margin:0;padding:0;will-change:transform}
 /* setas da galeria: iguais às da página de nichos */
-.galeria-setas{display:flex;justify-content:center;gap:10px;margin-top:6px;position:relative;z-index:2}
+/* top: desconta a altura das fotos (que crescem com a tela), para as setas ficarem sempre acima delas, sem encostar */
+.galeria-setas{display:flex;justify-content:center;gap:10px;margin-top:6px;position:relative;z-index:2;top:calc(283.7px - clamp(150px,15vw,190px)*16/9)}
 /* câmera: figurinha colada no caderno (contorno branco). Com "Mover enfeites" ligado dá para mover, girar e mudar o tamanho */
 html.ed-brilhos .galeria-clique{pointer-events:auto;outline:1px dotted var(--vermelho);outline-offset:4px;cursor:move}
 .galeria-clique > *{pointer-events:none}
