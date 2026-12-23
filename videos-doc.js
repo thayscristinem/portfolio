@@ -1,6 +1,6 @@
 /* Gerado sozinho todo dia por atualizar-videos.ps1 a partir do Google Doc. Não edite: as mudanças voltam no dia seguinte. */
 window.VIDEOS_DOC = {
-    "atualizado":  "2026-12-22 08:01",
+    "atualizado":  "2026-12-23 03:29",
     "nichos":  {
                    "haircare":  [
                                     {
@@ -126,6 +126,10 @@ window.VIDEOS_DOC = {
                                   {
                                       "marca":  "Loverain",
                                       "link":  "https://youtube.com/shorts/Cd1QhO905tc"
+                                  },
+                                  {
+                                      "marca":  "Eyes Fav",
+                                      "link":  "https://youtube.com/shorts/7JmsqMsXPts"
                                   }
                               ],
                    "moda-provador":  [
@@ -273,12 +277,47 @@ window.VIDEOS_DOC = {
                                         }
                                     ],
                    "fitness":  [
-
+                                   {
+                                       "marca":  "Allp Fit",
+                                       "link":  "https://youtube.com/shorts/_27_hCYSvtI"
+                                   },
+                                   {
+                                       "marca":  "Joingo",
+                                       "link":  "https://youtube.com/shorts/teLVGoKgNlU"
+                                   },
+                                   {
+                                       "marca":  "Allp Fit",
+                                       "link":  "https://youtube.com/shorts/55hQ3R9PoAg"
+                                   },
+                                   {
+                                       "marca":  "Personaç Allan",
+                                       "link":  "https://youtube.com/shorts/wOXqNXIRamg"
+                                   }
                                ],
                    "casa":  [
                                 {
                                     "marca":  "Vinagreen",
                                     "link":  "https://youtube.com/shorts/p6e3_weepj4"
+                                },
+                                {
+                                    "marca":  "Shopee",
+                                    "link":  "https://youtube.com/shorts/3PEnZ7G1L-4"
+                                },
+                                {
+                                    "marca":  "Omo",
+                                    "link":  "https://youtube.com/shorts/yg22z-7vWRo"
+                                },
+                                {
+                                    "marca":  "Cif",
+                                    "link":  "https://youtube.com/shorts/SF2h7c9IKJs"
+                                },
+                                {
+                                    "marca":  "Downy",
+                                    "link":  "https://youtube.com/shorts/_lJ5zxRBJ2E"
+                                },
+                                {
+                                    "marca":  "Shopee",
+                                    "link":  "https://youtube.com/shorts/3XHuHqJkfsU"
                                 }
                             ],
                    "lifestyle":  [
@@ -305,21 +344,88 @@ window.VIDEOS_DOC = {
                                      {
                                          "marca":  "Oboticario",
                                          "link":  "https://youtube.com/shorts/ZnODwKs8TYM"
+                                     },
+                                     {
+                                         "marca":  "Bradesco",
+                                         "link":  "https://youtube.com/shorts/dc-9J5O_OUo"
+                                     },
+                                     {
+                                         "marca":  "Keeta",
+                                         "link":  "https://youtube.com/shorts/eFKNiYZEuuk"
+                                     },
+                                     {
+                                         "marca":  "Globoplay",
+                                         "link":  "https://youtube.com/shorts/PCcmTFecjes"
+                                     },
+                                     {
+                                         "marca":  "Mercado Livre",
+                                         "link":  "https://youtube.com/shorts/GTeeXUsewhw"
                                      }
                                  ],
                    "casal":  [
                                  {
                                      "marca":  "Keeta",
                                      "link":  "https://youtube.com/shorts/OFSwVykdNec"
+                                 },
+                                 {
+                                     "marca":  "Mccain",
+                                     "link":  "https://youtube.com/shorts/imj7xBd9dPg"
+                                 },
+                                 {
+                                     "marca":  "Look Casal",
+                                     "link":  "https://youtube.com/shorts/7Rmvf3TdtF4"
+                                 },
+                                 {
+                                     "marca":  "Liviana",
+                                     "link":  "https://youtube.com/shorts/5E1CoyuZ-Vs"
                                  }
                              ],
                    "viagem":  [
-
+                                  {
+                                      "marca":  "Reserva",
+                                      "link":  "https://youtube.com/shorts/nJremD3jcdY"
+                                  },
+                                  {
+                                      "marca":  "Aime",
+                                      "link":  "https://youtube.com/shorts/2gG-PvIW9Cg"
+                                  },
+                                  {
+                                      "marca":  "Aime",
+                                      "link":  "https://youtube.com/shorts/6yys-UvIVFw"
+                                  },
+                                  {
+                                      "marca":  "Chalé Raizes",
+                                      "link":  "https://youtube.com/shorts/hPRU_IVvOko"
+                                  },
+                                  {
+                                      "marca":  "Trend",
+                                      "link":  "https://youtube.com/shorts/-LHU4TgALvE"
+                                  },
+                                  {
+                                      "marca":  "Trend Lugares",
+                                      "link":  "https://youtube.com/shorts/_UqNLSuu7dQ"
+                                  }
                               ],
                    "unboxing":  [
                                     {
                                         "marca":  "Carla Leone Beauty",
                                         "link":  "https://youtube.com/shorts/NDZS7YguqEI"
+                                    },
+                                    {
+                                        "marca":  "Bauny",
+                                        "link":  "https://youtube.com/shorts/i26FCs12Hg0"
+                                    },
+                                    {
+                                        "marca":  "Mac",
+                                        "link":  "https://youtube.com/shorts/yoRy__q2hw4"
+                                    },
+                                    {
+                                        "marca":  "Eos",
+                                        "link":  "https://youtube.com/shorts/Bw-4k4HrSwc"
+                                    },
+                                    {
+                                        "marca":  "Soapy Chic",
+                                        "link":  "https://youtube.com/shorts/GKRWk-n897Y"
                                     }
                                 ]
                },
@@ -356,6 +462,7 @@ window.VIDEOS_DOC = {
                   "IsF7bOhZ58s":  "imagens/capas/IsF7bOhZ58s.jpg",
                   "6GGtacQyNBY":  "imagens/capas/6GGtacQyNBY.jpg",
                   "Cd1QhO905tc":  "imagens/capas/Cd1QhO905tc.jpg",
+                  "7JmsqMsXPts":  "imagens/capas/7JmsqMsXPts.jpg",
                   "kEPSdpwkn9Q":  "imagens/capas/kEPSdpwkn9Q.jpg",
                   "5L1mBG1k-dc":  "imagens/capas/5L1mBG1k-dc.jpg",
                   "sNsosRZNLo8":  "imagens/capas/sNsosRZNLo8.jpg",
@@ -389,14 +496,40 @@ window.VIDEOS_DOC = {
                   "YcHCUGw2p1I":  "imagens/capas/YcHCUGw2p1I.jpg",
                   "2_LZJ8w_q2w":  "imagens/capas/2_LZJ8w_q2w.jpg",
                   "g83ZPPShEHQ":  "imagens/capas/g83ZPPShEHQ.jpg",
+                  "_27_hCYSvtI":  "imagens/capas/_27_hCYSvtI.jpg",
+                  "teLVGoKgNlU":  "imagens/capas/teLVGoKgNlU.jpg",
+                  "55hQ3R9PoAg":  "imagens/capas/55hQ3R9PoAg.jpg",
+                  "wOXqNXIRamg":  "imagens/capas/wOXqNXIRamg.jpg",
                   "p6e3_weepj4":  "imagens/capas/p6e3_weepj4.jpg",
+                  "3PEnZ7G1L-4":  "imagens/capas/3PEnZ7G1L-4.jpg",
+                  "yg22z-7vWRo":  "imagens/capas/yg22z-7vWRo.jpg",
+                  "SF2h7c9IKJs":  "imagens/capas/SF2h7c9IKJs.jpg",
+                  "_lJ5zxRBJ2E":  "imagens/capas/_lJ5zxRBJ2E.jpg",
+                  "3XHuHqJkfsU":  "imagens/capas/3XHuHqJkfsU.jpg",
                   "_Q3ShpWx7n4":  "imagens/capas/_Q3ShpWx7n4.jpg",
                   "L95siC4vfcQ":  "imagens/capas/L95siC4vfcQ.jpg",
                   "3rYG435oYjI":  "imagens/capas/3rYG435oYjI.jpg",
                   "iH4PcBn6BRs":  "imagens/capas/iH4PcBn6BRs.jpg",
                   "vvbF6etkKKE":  "imagens/capas/vvbF6etkKKE.jpg",
                   "ZnODwKs8TYM":  "imagens/capas/ZnODwKs8TYM.jpg",
+                  "dc-9J5O_OUo":  "imagens/capas/dc-9J5O_OUo.jpg",
+                  "eFKNiYZEuuk":  "imagens/capas/eFKNiYZEuuk.jpg",
+                  "PCcmTFecjes":  "imagens/capas/PCcmTFecjes.jpg",
+                  "GTeeXUsewhw":  "imagens/capas/GTeeXUsewhw.jpg",
                   "OFSwVykdNec":  "imagens/capas/OFSwVykdNec.jpg",
-                  "NDZS7YguqEI":  "imagens/capas/NDZS7YguqEI.jpg"
+                  "imj7xBd9dPg":  "imagens/capas/imj7xBd9dPg.jpg",
+                  "7Rmvf3TdtF4":  "imagens/capas/7Rmvf3TdtF4.jpg",
+                  "5E1CoyuZ-Vs":  "imagens/capas/5E1CoyuZ-Vs.jpg",
+                  "nJremD3jcdY":  "imagens/capas/nJremD3jcdY.jpg",
+                  "2gG-PvIW9Cg":  "imagens/capas/2gG-PvIW9Cg.jpg",
+                  "6yys-UvIVFw":  "imagens/capas/6yys-UvIVFw.jpg",
+                  "hPRU_IVvOko":  "imagens/capas/hPRU_IVvOko.jpg",
+                  "-LHU4TgALvE":  "imagens/capas/-LHU4TgALvE.jpg",
+                  "_UqNLSuu7dQ":  "imagens/capas/_UqNLSuu7dQ.jpg",
+                  "NDZS7YguqEI":  "imagens/capas/NDZS7YguqEI.jpg",
+                  "i26FCs12Hg0":  "imagens/capas/i26FCs12Hg0.jpg",
+                  "yoRy__q2hw4":  "imagens/capas/yoRy__q2hw4.jpg",
+                  "Bw-4k4HrSwc":  "imagens/capas/Bw-4k4HrSwc.jpg",
+                  "GKRWk-n897Y":  "imagens/capas/GKRWk-n897Y.jpg"
               }
 };
