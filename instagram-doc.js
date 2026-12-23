@@ -2,22 +2,22 @@
 window.INSTAGRAM_DOC = {
     "atualizado":  "23/12/2026",
     "visualizacoes":  {
-                          "total":  51406,
-                          "seguidores":  46.7,
-                          "naoSeguidores":  53.3,
-                          "alcance":  15529,
-                          "reels":  62.6,
-                          "stories":  37.4,
+                          "total":  48263,
+                          "seguidores":  48.4,
+                          "naoSeguidores":  51.6,
+                          "alcance":  13866,
+                          "reels":  61.3,
+                          "stories":  38.7,
                           "posts":  0
                       },
     "interacoes":  {
-                       "total":  1640,
-                       "seguidores":  66.2,
-                       "naoSeguidores":  33.8,
-                       "alcance":  631,
-                       "reels":  60.7,
-                       "stories":  35.9,
-                       "posts":  3.5
+                       "total":  1532,
+                       "seguidores":  70,
+                       "naoSeguidores":  30,
+                       "alcance":  548,
+                       "reels":  58.6,
+                       "stories":  37.7,
+                       "posts":  3.7
                    },
     "publico":  {
                     "mulheres":  75.8,
