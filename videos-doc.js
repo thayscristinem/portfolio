@@ -1,6 +1,6 @@
 /* Gerado sozinho todo dia por atualizar-videos.ps1 a partir do Google Doc. Não edite: as mudanças voltam no dia seguinte. */
 window.VIDEOS_DOC = {
-    "atualizado":  "2026-12-23 03:29",
+    "atualizado":  "2026-12-23 08:02",
     "nichos":  {
                    "haircare":  [
                                     {
@@ -190,7 +190,7 @@ window.VIDEOS_DOC = {
                                         "link":  "https://youtube.com/shorts/gox2QdPSFco"
                                     },
                                     {
-                                        "marca":  "Loeral protetor",
+                                        "marca":  "Loreal protetor",
                                         "link":  "https://youtube.com/shorts/4zMOE-M7J2Y"
                                     },
                                     {
@@ -290,7 +290,7 @@ window.VIDEOS_DOC = {
                                        "link":  "https://youtube.com/shorts/55hQ3R9PoAg"
                                    },
                                    {
-                                       "marca":  "Personaç Allan",
+                                       "marca":  "Personal Allan",
                                        "link":  "https://youtube.com/shorts/wOXqNXIRamg"
                                    }
                                ],
