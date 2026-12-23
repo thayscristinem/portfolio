@@ -1192,6 +1192,7 @@ html.editando .nicho-player{pointer-events:none}
 </script>
 <style>#ed-botao,#ed-barra,#ed-hover,#ed-sel{display:none !important}</style>
 <script src="videos-doc.js"></script>
+<script src="instagram-doc.js"></script>
 <script>
 /* =====================================================================
    SEUS DADOS: edite aqui sem mexer no HTML
@@ -1386,6 +1387,21 @@ const INSTAGRAM = {
   }
 };
 
+/* Atualização diária (7:00): instagram-doc.js traz os números novos por cima dos de cima, que ficam só de reserva */
+(function () {
+  const d = window.INSTAGRAM_DOC; if (!d) return;
+  INSTAGRAM.atualizado = d.atualizado;
+  ["visualizacoes", "interacoes"].forEach((k) => {
+    const n = d[k], a = INSTAGRAM[k];
+    a.total = n.total; a.seguidores = n.seguidores; a.naoSeguidores = n.naoSeguidores; a.extra.valor = n.alcance;
+    a.porTipo = [["Reels", n.reels], ["Stories", n.stories], ["Posts", n.posts]];
+  });
+  const p = d.publico;
+  if (p) INSTAGRAM.publico = {
+    genero: [["Mulheres", p.mulheres], ["Homens", p.homens]],
+    idades: [["18-24", p.i18], ["25-34", p.i25], ["35-44", p.i35], ["45-54", p.i45]].sort((x, y) => y[1] - x[1])
+  };
+})();
 /* DEPOIMENTOS: o que as marcas disseram.
    logo = imagem do logo | marca | pessoa = quem falou | mensagem = a mensagem curta (aparece como balão)
    texto = o depoimento | numero + rotulo = resultado (opcional, deixe vazio para não aparecer) */
