@@ -1,30 +1,30 @@
 /* Gerado todo dia por atualizar-instagram.ps1. Não edite: volta no dia seguinte. */
 window.INSTAGRAM_DOC = {
-    "atualizado":  "23/12/2026",
+    "atualizado":  "24/12/2026",
     "visualizacoes":  {
-                          "total":  48263,
-                          "seguidores":  48.4,
-                          "naoSeguidores":  51.6,
-                          "alcance":  13866,
-                          "reels":  61.3,
-                          "stories":  38.7,
+                          "total":  47261,
+                          "seguidores":  48.7,
+                          "naoSeguidores":  51.3,
+                          "alcance":  13485,
+                          "reels":  60.9,
+                          "stories":  39,
                           "posts":  0
                       },
     "interacoes":  {
-                       "total":  1532,
-                       "seguidores":  70,
-                       "naoSeguidores":  30,
-                       "alcance":  548,
-                       "reels":  58.6,
+                       "total":  1534,
+                       "seguidores":  70.7,
+                       "naoSeguidores":  29.3,
+                       "alcance":  540,
+                       "reels":  58.2,
                        "stories":  37.7,
-                       "posts":  3.7
+                       "posts":  4.1
                    },
     "publico":  {
                     "mulheres":  75.8,
                     "homens":  24.2,
-                    "i18":  10.9,
+                    "i18":  10.8,
                     "i25":  50.2,
                     "i35":  23.6,
-                    "i45":  9.9
+                    "i45":  10
                 }
 };
